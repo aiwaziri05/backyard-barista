@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+:root {
+  --bg-parchment: #f6f1e9;
+  --bg-surface: #fcf9f4;
+  --bg-subtle: #eee6da;
+  --ink-espresso: #1e1815;
+  --ink-walnut: #5e5046;
+  --border-linen: #e1d7c8;
+  --border-strong: #c8baa5;
+  --accent-sienna: #9b4527;
+  --accent-sienna-hover: #7d351c;
+  --accent-crema: #c98636;
+  --accent-sage: #385e47;
+  --danger-roast: #a8322d;
+}
+
+@theme inline {
+  --color-background: var(--bg-parchment);
+  --color-foreground: var(--ink-espresso);
+  --color-surface: var(--bg-surface);
+  --color-subtle: var(--bg-subtle);
+  --color-muted: var(--ink-walnut);
+  --color-border: var(--border-linen);
+  --color-sienna: var(--accent-sienna);
+  --color-crema: var(--accent-crema);
+  --color-sage: var(--accent-sage);
+  --font-serif: var(--font-fraunces);
+  --font-sans: var(--font-jakarta);
+  --font-mono: var(--font-jetbrains);
+}
+
+* {
+  border-color: var(--border-linen);
+}
+
+html {
+  background-color: var(--bg-parchment);
+  color: var(--ink-espresso);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-parchment);
+  color: var(--ink-espresso);
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  caret-color: var(--accent-sienna);
+  text-rendering: optimizeLegibility;
+}
+
+/* Browser surface theming */
+::selection {
+  background-color: #e8cab8;
+  color: #1e1815;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-sienna);
+  outline-offset: 2px;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-parchment);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cfc2af;
+  border-radius: 999px;
+  border: 2px solid var(--bg-parchment);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b5a38b;
+}
+
+.font-display {
+  font-family: var(--font-fraunces), Georgia, serif;
+  letter-spacing: -0.025em;
+}
+
+.tabular-measure {
+  font-family: var(--font-jetbrains), ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom range slider for Dose/Ratio Scaler */
+input[type="range"].barista-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: #dfd5c5;
+}
+
+input[type="range"].barista-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--accent-sienna);
+  border: 2px solid var(--bg-surface);
+  box-shadow: 0 2px 6px rgba(30, 24, 21, 0.22);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+input[type="range"].barista-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}

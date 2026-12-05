@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "pid": 25832,
+  "transport": "streamable-http",
+  "url": "http://127.0.0.1:63848/mcp",
+  "sessionToken": "e9d46f7843de263acc221cb0ed0a25a0f3a3ac9d6e66705d136fccd07248efcc",
+  "workspaceFolders": [
+    "c:\\xampp\\htdocs\\backyard-brista"
+  ],
+  "createdAt": "2026-12-05T15:23:31.850Z"
+}
